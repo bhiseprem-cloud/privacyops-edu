@@ -9,7 +9,7 @@ jobs:
         with: {python-version: '3.12', cache: pip}
       - run: python -m pip install --upgrade pip==26.2.0
       - run: python -m pip install '.[dev]'
-      - run: PYTHONPATH=backend pytest -q
+      - run: PYTHONPATH=backend:. python -m pytest -q
       - run: ruff check backend
       - run: pip-audit
   frontend:
