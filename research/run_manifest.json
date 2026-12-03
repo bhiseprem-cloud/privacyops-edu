@@ -1,0 +1,13 @@
+{
+  "run_at_utc": "2026-11-03T18:24:01.113326+00:00",
+  "dataset_cases": 120,
+  "dataset_sha256": "3cc7ea17899a0643e700cde8b220a94174a80bbf7172760b43033de9d6935962",
+  "provider": "mock",
+  "model": "local-deterministic-v1",
+  "prompt_version": "candidate-span-v2",
+  "schema_version": "candidate-evidence-v1",
+  "ruleset_version": "dpdp-2025.11-v1",
+  "provider_note": "mock is a deterministic offline adapter and is not a language model experiment",
+  "manual_labels": "pending independent human annotation",
+  "metrics": "not computed; adjudicated reference labels are incomplete"
+}

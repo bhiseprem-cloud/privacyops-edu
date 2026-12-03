@@ -1,0 +1,121 @@
+case_id,method,notice_label,notice_quote,retention_label,retention_quote,ground_label,ground_quote
+SYN-001,ai_mock,0,,0,,0,
+SYN-002,ai_mock,0,,0,,0,
+SYN-003,ai_mock,0,,0,,0,
+SYN-004,ai_mock,0,,0,,0,
+SYN-005,ai_mock,0,,0,,0,
+SYN-006,ai_mock,0,,0,,0,
+SYN-007,ai_mock,0,,0,,0,
+SYN-008,ai_mock,0,,0,,0,
+SYN-009,ai_mock,0,,0,,0,
+SYN-010,ai_mock,0,,0,,0,
+SYN-011,ai_mock,0,,0,,0,
+SYN-012,ai_mock,0,,0,,0,
+SYN-013,ai_mock,0,,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-014,ai_mock,0,,0,,1,The institution records the selected processing ground for review.
+SYN-015,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-016,ai_mock,0,,0,,1,Consent is requested before this optional service begins.
+SYN-017,ai_mock,0,,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-018,ai_mock,0,,0,,1,The institution records the selected processing ground for review.
+SYN-019,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-020,ai_mock,0,,0,,1,Consent is requested before this optional service begins.
+SYN-021,ai_mock,0,,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-022,ai_mock,0,,0,,1,The institution records the selected processing ground for review.
+SYN-023,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-024,ai_mock,0,,0,,1,Consent is requested before this optional service begins.
+SYN-025,ai_mock,0,,1,Records are kept until course completion; deletion follows.,0,
+SYN-026,ai_mock,0,,1,"After 120 days, the records are removed from the system.",0,
+SYN-027,ai_mock,0,,1,"Records are retained for 150 days, then deleted.",0,
+SYN-028,ai_mock,0,,1,The retention period is 180 days.,0,
+SYN-029,ai_mock,0,,1,Records are kept until account closure; deletion follows.,0,
+SYN-030,ai_mock,0,,1,"After 240 days, the records are removed from the system.",0,
+SYN-031,ai_mock,0,,1,"Records are retained for 270 days, then deleted.",0,
+SYN-032,ai_mock,0,,1,The retention period is 300 days.,0,
+SYN-033,ai_mock,0,,1,Records are kept until the end of the academic year; deletion follows.,0,
+SYN-034,ai_mock,0,,1,"After 360 days, the records are removed from the system.",0,
+SYN-035,ai_mock,0,,1,"Records are retained for 390 days, then deleted.",0,
+SYN-036,ai_mock,0,,1,The retention period is 420 days.,0,
+SYN-037,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 90 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-038,ai_mock,0,,1,"Records are retained for 120 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-039,ai_mock,0,,1,The retention period is 150 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-040,ai_mock,0,,1,Records are kept until course completion; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-041,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 210 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-042,ai_mock,0,,1,"Records are retained for 240 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-043,ai_mock,0,,1,The retention period is 270 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-044,ai_mock,0,,1,Records are kept until account closure; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-045,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 330 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-046,ai_mock,0,,1,"Records are retained for 360 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-047,ai_mock,0,,1,The retention period is 390 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-048,ai_mock,0,,1,Records are kept until the end of the academic year; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-049,ai_mock,1,Purpose: issue campus identification cards.,0,,0,
+SYN-050,ai_mock,1,The service uses information to coordinate student support services.,0,,0,
+SYN-051,ai_mock,1,Information is collected for administer course registration.,0,,0,
+SYN-052,ai_mock,0,,0,,0,
+SYN-053,ai_mock,1,Purpose: send timetable updates to guardians.,0,,0,
+SYN-054,ai_mock,1,The service uses information to manage library borrowing.,0,,0,
+SYN-055,ai_mock,1,Information is collected for issue campus identification cards.,0,,0,
+SYN-056,ai_mock,0,,0,,0,
+SYN-057,ai_mock,1,Purpose: administer course registration.,0,,0,
+SYN-058,ai_mock,1,The service uses information to record examination attendance.,0,,0,
+SYN-059,ai_mock,1,Information is collected for send timetable updates to guardians.,0,,0,
+SYN-060,ai_mock,0,,0,,0,
+SYN-061,ai_mock,1,The service uses information to coordinate student support services.,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-062,ai_mock,1,Information is collected for administer course registration.,0,,1,The institution records the selected processing ground for review.
+SYN-063,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-064,ai_mock,1,Purpose: send timetable updates to guardians.,0,,1,Consent is requested before this optional service begins.
+SYN-065,ai_mock,1,The service uses information to manage library borrowing.,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-066,ai_mock,1,Information is collected for issue campus identification cards.,0,,1,The institution records the selected processing ground for review.
+SYN-067,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-068,ai_mock,1,Purpose: administer course registration.,0,,1,Consent is requested before this optional service begins.
+SYN-069,ai_mock,1,The service uses information to record examination attendance.,0,,1,The individual may withdraw consent through the privacy desk.
+SYN-070,ai_mock,1,Information is collected for send timetable updates to guardians.,0,,1,The institution records the selected processing ground for review.
+SYN-071,ai_mock,1,A consent choice is recorded for this stated purpose.,0,,1,A consent choice is recorded for this stated purpose.
+SYN-072,ai_mock,1,Purpose: issue campus identification cards.,0,,1,Consent is requested before this optional service begins.
+SYN-073,ai_mock,1,Information is collected for administer course registration.,1,Records are kept until course completion; deletion follows.,0,
+SYN-074,ai_mock,0,,1,"After 120 days, the records are removed from the system.",0,
+SYN-075,ai_mock,1,Purpose: send timetable updates to guardians.,1,"Records are retained for 150 days, then deleted.",0,
+SYN-076,ai_mock,1,The service uses information to manage library borrowing.,1,The retention period is 180 days.,0,
+SYN-077,ai_mock,1,Information is collected for issue campus identification cards.,1,Records are kept until account closure; deletion follows.,0,
+SYN-078,ai_mock,0,,1,"After 240 days, the records are removed from the system.",0,
+SYN-079,ai_mock,1,Purpose: administer course registration.,1,"Records are retained for 270 days, then deleted.",0,
+SYN-080,ai_mock,1,The service uses information to record examination attendance.,1,The retention period is 300 days.,0,
+SYN-081,ai_mock,1,Information is collected for send timetable updates to guardians.,1,Records are kept until the end of the academic year; deletion follows.,0,
+SYN-082,ai_mock,0,,1,"After 360 days, the records are removed from the system.",0,
+SYN-083,ai_mock,1,Purpose: issue campus identification cards.,1,"Records are retained for 390 days, then deleted.",0,
+SYN-084,ai_mock,1,The service uses information to coordinate student support services.,1,The retention period is 420 days.,0,
+SYN-085,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 90 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-086,ai_mock,1,Purpose: send timetable updates to guardians.,1,"Records are retained for 120 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-087,ai_mock,1,The service uses information to manage library borrowing.,1,The retention period is 150 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-088,ai_mock,1,Information is collected for issue campus identification cards.,1,Records are kept until course completion; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-089,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 210 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-090,ai_mock,1,Purpose: administer course registration.,1,"Records are retained for 240 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-091,ai_mock,1,The service uses information to record examination attendance.,1,The retention period is 270 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-092,ai_mock,1,Information is collected for send timetable updates to guardians.,1,Records are kept until account closure; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-093,ai_mock,1,A consent choice is recorded for this stated purpose.,1,"After 330 days, the records are removed from the system.",1,A consent choice is recorded for this stated purpose.
+SYN-094,ai_mock,1,Purpose: issue campus identification cards.,1,"Records are retained for 360 days, then deleted.",1,Consent is requested before this optional service begins.
+SYN-095,ai_mock,1,The service uses information to coordinate student support services.,1,The retention period is 390 days.,1,The individual may withdraw consent through the privacy desk.
+SYN-096,ai_mock,1,Information is collected for administer course registration.,1,Records are kept until the end of the academic year; deletion follows.,1,The institution records the selected processing ground for review.
+SYN-097,ai_mock,1,Purpose: schedule examinations.,1,Records are retained for 90 days.,0,
+SYN-098,ai_mock,0,,0,,0,
+SYN-099,ai_mock,1,The course purpose is to teach retention as a concept; no learner record is described.,1,The course purpose is to teach retention as a concept; no learner record is described.,0,
+SYN-100,ai_mock,1,Purpose: issue synthetic campus cards.,0,,0,
+SYN-101,ai_mock,0,,0,,0,
+SYN-102,ai_mock,0,,0,,1,Consent is recorded for optional reminders.
+SYN-103,ai_mock,0,,1,The student attends a lesson about deleting duplicate rows; this note describes no actual record policy.,0,
+SYN-104,ai_mock,0,,0,,1,A consent form is listed in the stationery inventory; no processing activity is stated.
+SYN-105,ai_mock,0,,0,,0,
+SYN-106,ai_mock,0,,1,Old records are removed after 180 days.,0,
+SYN-107,ai_mock,0,,0,,1,A learner can revoke the optional service choice at any time.
+SYN-108,ai_mock,1,Purpose: manage course registration.,1,Records are kept until account closure.,0,
+SYN-109,ai_mock,1,Purpose: schedule examinations.,1,Records are retained for 90 days.,0,
+SYN-110,ai_mock,0,,0,,0,
+SYN-111,ai_mock,1,The course purpose is to teach retention as a concept; no learner record is described.,1,The course purpose is to teach retention as a concept; no learner record is described.,0,
+SYN-112,ai_mock,1,Purpose: issue synthetic campus cards.,0,,0,
+SYN-113,ai_mock,0,,0,,0,
+SYN-114,ai_mock,0,,0,,1,Consent is recorded for optional reminders.
+SYN-115,ai_mock,0,,1,The student attends a lesson about deleting duplicate rows; this note describes no actual record policy.,0,
+SYN-116,ai_mock,0,,0,,1,A consent form is listed in the stationery inventory; no processing activity is stated.
+SYN-117,ai_mock,0,,0,,0,
+SYN-118,ai_mock,0,,1,Old records are removed after 180 days.,0,
+SYN-119,ai_mock,0,,0,,1,A learner can revoke the optional service choice at any time.
+SYN-120,ai_mock,1,Purpose: manage course registration.,1,Records are kept until account closure.,0,

@@ -1,31 +1,16 @@
-# Python
+.env
+*.db
 __pycache__/
-*.py[cod]
-.venv/
-venv/
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Node.js
+.venv/
 node_modules/
 dist/
-.next/
-
-# Environment files and secrets
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# OS and editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Local databases and logs
-*.sqlite3
-*.db
-*.log
+.ruff_cache/
+.tmp/
+.playwright/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+*.egg-info/
+.tmp/
+*.pyc
